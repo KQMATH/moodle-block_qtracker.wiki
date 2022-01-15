@@ -1,4 +1,4 @@
-# QTracker
+# QTracker block
 
 Question tracker block Moodle plugin.
 
