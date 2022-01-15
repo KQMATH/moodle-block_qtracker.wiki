@@ -1,0 +1,17 @@
+# QTracker
+
+Question tracker block Moodle plugin.
+
+* [Project README](https://github.com/KQMATH/moodle-block_qtracker#readme)
+* [Credits](Credits)
+
+## Where to start ##
+
+Welcome to the official user documentation for the [QTracker block module](https://moodle.org/plugins/block_qtracker).
+
+For further documentation of QTracker, see the main [QTracker local module](https://moodle.org/plugins/local_qtracker).
+
+### FAQ
+#### Why is the QTracker block not showing up in my Quiz activity?  
+All Quiz activity modules defaults to hide all blocks during an attempt. This must be changed in order for the QTracker block to show up for students. Go to the "Edit settings" for the Quiz activity. Then, under "Appearance", set the "Show blocks during quiz attempts" to `Yes`.
+
