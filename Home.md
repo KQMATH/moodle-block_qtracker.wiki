@@ -9,6 +9,9 @@ Question tracker block Moodle plugin.
 
 Welcome to the official user documentation for the [QTracker block module](https://moodle.org/plugins/block_qtracker).
 
+* **Administrators**
+  * [Installation instructions](Installation-instructions#installation-instructions)
+
 For further documentation of QTracker, see the main [QTracker local module](https://moodle.org/plugins/local_qtracker).
 
 ### FAQ
